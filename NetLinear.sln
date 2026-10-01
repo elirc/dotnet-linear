@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetLinear.Api", "src\NetLinear.Api\NetLinear.Api.csproj", "{A74F77C1-99AE-4A3B-AE32-6797DB3F7D01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetLinear.Application", "src\NetLinear.Application\NetLinear.Application.csproj", "{BC3EB69B-B173-4F85-B2D0-F983A3F09102}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetLinear.Domain", "src\NetLinear.Domain\NetLinear.Domain.csproj", "{C0A66DD7-E894-4319-B9A7-02489E04D4C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetLinear.Infrastructure", "src\NetLinear.Infrastructure\NetLinear.Infrastructure.csproj", "{55B33808-2D90-4EF2-9066-3D27F37355BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetLinear.Tests", "tests\NetLinear.Tests\NetLinear.Tests.csproj", "{26E4792F-C184-4936-9EA4-8D527A18D615}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A74F77C1-99AE-4A3B-AE32-6797DB3F7D01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A74F77C1-99AE-4A3B-AE32-6797DB3F7D01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A74F77C1-99AE-4A3B-AE32-6797DB3F7D01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A74F77C1-99AE-4A3B-AE32-6797DB3F7D01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC3EB69B-B173-4F85-B2D0-F983A3F09102}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC3EB69B-B173-4F85-B2D0-F983A3F09102}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC3EB69B-B173-4F85-B2D0-F983A3F09102}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC3EB69B-B173-4F85-B2D0-F983A3F09102}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0A66DD7-E894-4319-B9A7-02489E04D4C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0A66DD7-E894-4319-B9A7-02489E04D4C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0A66DD7-E894-4319-B9A7-02489E04D4C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0A66DD7-E894-4319-B9A7-02489E04D4C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55B33808-2D90-4EF2-9066-3D27F37355BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55B33808-2D90-4EF2-9066-3D27F37355BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55B33808-2D90-4EF2-9066-3D27F37355BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55B33808-2D90-4EF2-9066-3D27F37355BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26E4792F-C184-4936-9EA4-8D527A18D615}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26E4792F-C184-4936-9EA4-8D527A18D615}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26E4792F-C184-4936-9EA4-8D527A18D615}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26E4792F-C184-4936-9EA4-8D527A18D615}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,13 @@
+
+> netlinear-web@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 1648 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.39 kB │ gzip:  0.27 kB
+dist/assets/index-CH-r4SFu.css    4.42 kB │ gzip:  1.41 kB
+dist/assets/index-CTOcUYM_.js   279.06 kB │ gzip: 84.29 kB
+✓ built in 1m 55s

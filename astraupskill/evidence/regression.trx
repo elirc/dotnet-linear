@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="677562e3-fd83-46fb-a284-54ae74e1ee9d" name="Owner@DESKTOP-T0PFEUT 2026-09-19 09:58:17" runUser="DESKTOP-T0PFEUT\Owner" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-09-19T09:58:17.9771545-07:00" queuing="2026-09-19T09:58:17.9771555-07:00" start="2026-09-19T09:58:08.6360147-07:00" finish="2026-09-19T09:59:48.4955271-07:00" />
+  <TestSettings name="default" id="4a08a1ca-7018-4c53-af8b-b1c5c56ff212">
+    <Deployment runDeploymentRoot="Owner_DESKTOP-T0PFEUT_2026-09-19_09_58_17" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="14fa7681-c316-4848-9702-2855dbd7d611" testId="68fb99f1-b523-6ceb-1aa0-9e50ea66a439" testName="NetLinear.Tests.ApiExceptionTests.Counter_overflow_and_invalid_rename_leave_domain_state_unchanged" computerName="DESKTOP-T0PFEUT" duration="00:00:00.4611345" startTime="2026-09-19T09:58:16.6367833-07:00" endTime="2026-09-19T09:58:16.6367838-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="14fa7681-c316-4848-9702-2855dbd7d611" />
+    <UnitTestResult executionId="a0fd3066-777d-4472-8162-194d009dd05b" testId="5bd354e8-8654-fed9-ca12-173ec7180bda" testName="NetLinear.Tests.IssueHandlerRegressionTests.Create_valid_references_persists_normalized_issue_and_clears_delivered_events" computerName="DESKTOP-T0PFEUT" duration="00:00:07.8285707" startTime="2026-09-19T09:59:37.3507379-07:00" endTime="2026-09-19T09:59:37.3507385-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a0fd3066-777d-4472-8162-194d009dd05b" />
+    <UnitTestResult executionId="0be195c6-4e80-4424-974e-a431fb2ed283" testId="5b84e852-fbac-49bc-7ebb-3896cb7fd353" testName="NetLinear.Tests.IssueDomainTests.Assign_records_activity_and_domain_event" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0269179" startTime="2026-09-19T09:58:16.6618534-07:00" endTime="2026-09-19T09:58:16.6618544-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0be195c6-4e80-4424-974e-a431fb2ed283" />
+    <UnitTestResult executionId="f266d503-3676-4571-9b47-453d8a76ad44" testId="1268093c-1d99-dca3-d221-978d0c94fa1e" testName="NetLinear.Tests.ApiSmokeTests.Healthz_returns_success_with_postgres" computerName="DESKTOP-T0PFEUT" duration="00:00:08.9797350" startTime="2026-09-19T09:58:45.8664866-07:00" endTime="2026-09-19T09:58:45.8664876-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f266d503-3676-4571-9b47-453d8a76ad44" />
+    <UnitTestResult executionId="300e4604-607a-4dc5-88d6-ab1b6485d264" testId="6537652d-aa26-2972-4849-fa235ea9e42d" testName="NetLinear.Tests.IssueDomainTests.MoveToState_rejects_target_outside_workflow" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0020787" startTime="2026-09-19T09:58:16.6420393-07:00" endTime="2026-09-19T09:58:16.6420398-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="300e4604-607a-4dc5-88d6-ab1b6485d264" />
+    <UnitTestResult executionId="c8be617e-5510-4f45-b572-f8da0db8569e" testId="f7ef5172-df85-92bd-78df-d42f8c4706d4" testName="NetLinear.Tests.IssueDomainTests.Same_state_move_still_requires_a_valid_target" computerName="DESKTOP-T0PFEUT" duration="00:00:00.4525321" startTime="2026-09-19T09:58:16.6254523-07:00" endTime="2026-09-19T09:58:16.6255758-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c8be617e-5510-4f45-b572-f8da0db8569e" />
+    <UnitTestResult executionId="07ef451a-05a6-41ac-9c39-106b5394959a" testId="700592aa-fbfd-30b8-fa26-ad398beaa899" testName="NetLinear.Tests.IssueDomainTests.UpdateDetails_rejects_out_of_range_estimate_before_mutating" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0019719" startTime="2026-09-19T09:58:16.6641388-07:00" endTime="2026-09-19T09:58:16.6641396-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="07ef451a-05a6-41ac-9c39-106b5394959a" />
+    <UnitTestResult executionId="44a1e368-c3f0-4203-9288-16efbc9ca1e3" testId="2a652885-ac42-32f5-2a81-55fa96e7f33f" testName="NetLinear.Tests.IssueHandlerRegressionTests.Queue_failure_occurs_after_commit_and_retains_events_for_explicit_recovery" computerName="DESKTOP-T0PFEUT" duration="00:00:06.5986826" startTime="2026-09-19T09:59:44.2655215-07:00" endTime="2026-09-19T09:59:44.2655224-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="44a1e368-c3f0-4203-9288-16efbc9ca1e3" />
+    <UnitTestResult executionId="8430e5a3-32da-46f6-85b3-8d3dc39980a1" testId="88be05d8-7629-09c8-3dd9-e7a6967779af" testName="NetLinear.Tests.IssueHandlerRegressionTests.State_version_and_foreign_target_reject_without_mutation" computerName="DESKTOP-T0PFEUT" duration="00:00:09.2685751" startTime="2026-09-19T09:59:29.1999442-07:00" endTime="2026-09-19T09:59:29.1999450-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8430e5a3-32da-46f6-85b3-8d3dc39980a1" />
+    <UnitTestResult executionId="1415db78-40b3-4965-8260-9640f7b1920b" testId="cf1acd4d-518a-f86b-d36e-6d8c97e35cfe" testName="NetLinear.Tests.IssueHandlerRegressionTests.Foreign_and_missing_references_fail_before_number_reservation" computerName="DESKTOP-T0PFEUT" duration="00:00:12.0105837" startTime="2026-09-19T09:59:19.6726184-07:00" endTime="2026-09-19T09:59:19.6726190-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1415db78-40b3-4965-8260-9640f7b1920b" />
+    <UnitTestResult executionId="ba47c576-2792-4fb9-8daa-c45f679c8537" testId="46841d91-2737-cc7b-f59c-b3aceea3f80b" testName="NetLinear.Tests.IssueDomainTests.UpdateDetails_rejects_invalid_priority_and_long_description" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0018623" startTime="2026-09-19T09:58:16.6417301-07:00" endTime="2026-09-19T09:58:16.6417306-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ba47c576-2792-4fb9-8daa-c45f679c8537" />
+    <UnitTestResult executionId="13b77a74-0277-4056-9cda-826a5dbc4d1f" testId="29f792f6-81ea-f44f-aed4-74ac627c54b7" testName="NetLinear.Tests.ApiExceptionTests.Expected_conflicts_are_409_but_unexpected_failures_are_generic_500" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0388965" startTime="2026-09-19T09:58:16.6653273-07:00" endTime="2026-09-19T09:58:16.6653280-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="13b77a74-0277-4056-9cda-826a5dbc4d1f" />
+    <UnitTestResult executionId="15189992-2f1a-4bc5-92b1-9073f2547bd9" testId="c351f509-b393-f319-2551-ca6ce22b1dbc" testName="NetLinear.Tests.IssueHandlerRegressionTests.Actual_xmin_save_conflict_preserves_winner_and_does_not_enqueue_loser_events" computerName="DESKTOP-T0PFEUT" duration="00:00:16.9895059" startTime="2026-09-19T09:59:03.1603074-07:00" endTime="2026-09-19T09:59:03.1603084-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="15189992-2f1a-4bc5-92b1-9073f2547bd9" />
+    <UnitTestResult executionId="5ce37de4-f481-4d4c-84a4-de7a6cf65b96" testId="4b94b5d2-60fd-6a1f-dbf5-3dcc0c72d553" testName="NetLinear.Tests.IssueHandlerRegressionTests.Invalid_values_preserve_tracked_and_persisted_counter_without_issue_activity_or_events" computerName="DESKTOP-T0PFEUT" duration="00:00:03.4634463" startTime="2026-09-19T09:59:06.8834539-07:00" endTime="2026-09-19T09:59:06.8834547-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5ce37de4-f481-4d4c-84a4-de7a6cf65b96" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="NetLinear.Tests.IssueDomainTests.Assign_records_activity_and_domain_event" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="5b84e852-fbac-49bc-7ebb-3896cb7fd353">
+      <Execution id="0be195c6-4e80-4424-974e-a431fb2ed283" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueDomainTests" name="Assign_records_activity_and_domain_event" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueDomainTests.Same_state_move_still_requires_a_valid_target" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="f7ef5172-df85-92bd-78df-d42f8c4706d4">
+      <Execution id="c8be617e-5510-4f45-b572-f8da0db8569e" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueDomainTests" name="Same_state_move_still_requires_a_valid_target" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueHandlerRegressionTests.Create_valid_references_persists_normalized_issue_and_clears_delivered_events" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="5bd354e8-8654-fed9-ca12-173ec7180bda">
+      <Execution id="a0fd3066-777d-4472-8162-194d009dd05b" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueHandlerRegressionTests" name="Create_valid_references_persists_normalized_issue_and_clears_delivered_events" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueHandlerRegressionTests.Foreign_and_missing_references_fail_before_number_reservation" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="cf1acd4d-518a-f86b-d36e-6d8c97e35cfe">
+      <Execution id="1415db78-40b3-4965-8260-9640f7b1920b" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueHandlerRegressionTests" name="Foreign_and_missing_references_fail_before_number_reservation" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueHandlerRegressionTests.Invalid_values_preserve_tracked_and_persisted_counter_without_issue_activity_or_events" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="4b94b5d2-60fd-6a1f-dbf5-3dcc0c72d553">
+      <Execution id="5ce37de4-f481-4d4c-84a4-de7a6cf65b96" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueHandlerRegressionTests" name="Invalid_values_preserve_tracked_and_persisted_counter_without_issue_activity_or_events" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.ApiExceptionTests.Counter_overflow_and_invalid_rename_leave_domain_state_unchanged" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="68fb99f1-b523-6ceb-1aa0-9e50ea66a439">
+      <Execution id="14fa7681-c316-4848-9702-2855dbd7d611" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.ApiExceptionTests" name="Counter_overflow_and_invalid_rename_leave_domain_state_unchanged" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueDomainTests.UpdateDetails_rejects_invalid_priority_and_long_description" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="46841d91-2737-cc7b-f59c-b3aceea3f80b">
+      <Execution id="ba47c576-2792-4fb9-8daa-c45f679c8537" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueDomainTests" name="UpdateDetails_rejects_invalid_priority_and_long_description" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueHandlerRegressionTests.State_version_and_foreign_target_reject_without_mutation" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="88be05d8-7629-09c8-3dd9-e7a6967779af">
+      <Execution id="8430e5a3-32da-46f6-85b3-8d3dc39980a1" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueHandlerRegressionTests" name="State_version_and_foreign_target_reject_without_mutation" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.ApiSmokeTests.Healthz_returns_success_with_postgres" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="1268093c-1d99-dca3-d221-978d0c94fa1e">
+      <Execution id="f266d503-3676-4571-9b47-453d8a76ad44" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.ApiSmokeTests" name="Healthz_returns_success_with_postgres" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueHandlerRegressionTests.Queue_failure_occurs_after_commit_and_retains_events_for_explicit_recovery" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="2a652885-ac42-32f5-2a81-55fa96e7f33f">
+      <Execution id="44a1e368-c3f0-4203-9288-16efbc9ca1e3" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueHandlerRegressionTests" name="Queue_failure_occurs_after_commit_and_retains_events_for_explicit_recovery" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueHandlerRegressionTests.Actual_xmin_save_conflict_preserves_winner_and_does_not_enqueue_loser_events" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="c351f509-b393-f319-2551-ca6ce22b1dbc">
+      <Execution id="15189992-2f1a-4bc5-92b1-9073f2547bd9" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueHandlerRegressionTests" name="Actual_xmin_save_conflict_preserves_winner_and_does_not_enqueue_loser_events" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.ApiExceptionTests.Expected_conflicts_are_409_but_unexpected_failures_are_generic_500" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="29f792f6-81ea-f44f-aed4-74ac627c54b7">
+      <Execution id="13b77a74-0277-4056-9cda-826a5dbc4d1f" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.ApiExceptionTests" name="Expected_conflicts_are_409_but_unexpected_failures_are_generic_500" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueDomainTests.UpdateDetails_rejects_out_of_range_estimate_before_mutating" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="700592aa-fbfd-30b8-fa26-ad398beaa899">
+      <Execution id="07ef451a-05a6-41ac-9c39-106b5394959a" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueDomainTests" name="UpdateDetails_rejects_out_of_range_estimate_before_mutating" />
+    </UnitTest>
+    <UnitTest name="NetLinear.Tests.IssueDomainTests.MoveToState_rejects_target_outside_workflow" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\netlinear.tests\bin\debug\net8.0\netlinear.tests.dll" id="6537652d-aa26-2972-4849-fa235ea9e42d">
+      <Execution id="300e4604-607a-4dc5-88d6-ab1b6485d264" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\b2f277b889f9\tests\NetLinear.Tests\bin\Debug\net8.0\NetLinear.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="NetLinear.Tests.IssueDomainTests" name="MoveToState_rejects_target_outside_workflow" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="68fb99f1-b523-6ceb-1aa0-9e50ea66a439" executionId="14fa7681-c316-4848-9702-2855dbd7d611" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5bd354e8-8654-fed9-ca12-173ec7180bda" executionId="a0fd3066-777d-4472-8162-194d009dd05b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5b84e852-fbac-49bc-7ebb-3896cb7fd353" executionId="0be195c6-4e80-4424-974e-a431fb2ed283" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1268093c-1d99-dca3-d221-978d0c94fa1e" executionId="f266d503-3676-4571-9b47-453d8a76ad44" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6537652d-aa26-2972-4849-fa235ea9e42d" executionId="300e4604-607a-4dc5-88d6-ab1b6485d264" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f7ef5172-df85-92bd-78df-d42f8c4706d4" executionId="c8be617e-5510-4f45-b572-f8da0db8569e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="700592aa-fbfd-30b8-fa26-ad398beaa899" executionId="07ef451a-05a6-41ac-9c39-106b5394959a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2a652885-ac42-32f5-2a81-55fa96e7f33f" executionId="44a1e368-c3f0-4203-9288-16efbc9ca1e3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="88be05d8-7629-09c8-3dd9-e7a6967779af" executionId="8430e5a3-32da-46f6-85b3-8d3dc39980a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cf1acd4d-518a-f86b-d36e-6d8c97e35cfe" executionId="1415db78-40b3-4965-8260-9640f7b1920b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46841d91-2737-cc7b-f59c-b3aceea3f80b" executionId="ba47c576-2792-4fb9-8daa-c45f679c8537" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29f792f6-81ea-f44f-aed4-74ac627c54b7" executionId="13b77a74-0277-4056-9cda-826a5dbc4d1f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c351f509-b393-f319-2551-ca6ce22b1dbc" executionId="15189992-2f1a-4bc5-92b1-9073f2547bd9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4b94b5d2-60fd-6a1f-dbf5-3dcc0c72d553" executionId="5ce37de4-f481-4d4c-84a4-de7a6cf65b96" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="14" executed="14" passed="14" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.01] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.31)&#xD;
+[xUnit.net 00:00:00.75]   Discovering: NetLinear.Tests&#xD;
+[xUnit.net 00:00:01.41]   Discovered:  NetLinear.Tests&#xD;
+[xUnit.net 00:00:01.43]   Starting:    NetLinear.Tests&#xD;
+[09:58:41 INF] User profile is available. Using 'C:\Users\Owner\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+[09:58:42 INF] Request starting HTTP/1.1 GET http://localhost/healthz - null null&#xD;
+[09:58:42 INF] Executing endpoint 'Health checks'&#xD;
+[09:58:44 INF] Executed endpoint 'Health checks'&#xD;
+[09:58:44 INF] HTTP GET /healthz responded 200 in 2467.7666 ms&#xD;
+[09:58:44 INF] Request finished HTTP/1.1 GET http://localhost/healthz - 200 null text/plain 2596.055ms&#xD;
+[xUnit.net 00:01:33.43]   Finished:    NetLinear.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
