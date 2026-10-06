@@ -27,6 +27,8 @@
 
 **Drill:** Add a `priority=Urgent` request trace table. Identify every file that must change if the UI adds a priority filter control.
 
+**Check:** No backend change is needed: [IssuesController.List](../../../src/NetLinear.Api/Controllers/IssuesController.cs#L43-L46) already turns `priority` into a filter term, and [ApplyPriority](../../../src/NetLinear.Application/Issues/Filtering/IssueFilterEngine.cs#L69-L82) parses it case-insensitively. The UI change touches `App.tsx` and `web/src/api/issues.ts`. In `issues.ts`, `issuesKey(teamId, q)` is shared by `useIssues`, `useCreateIssue` and `useMoveIssue`, so all three must take the new filter. Otherwise the mutations snapshot and invalidate a different cache entry than the one on screen.
+
 **Self-grade:** Basic: trace files. Solid: explain cache key. Strong: propose SQL/index verification.
 
 ## Flow: Create Issue
@@ -56,6 +58,8 @@
 
 **Drill:** Write the acceptance criteria for an integration test that proves invalid estimates return ProblemDetails.
 
+**Check:** `estimate: 101` fails `InclusiveBetween(0, 100)` at [CreateIssueCommand.cs:28](../../../src/NetLinear.Application/Issues/CreateIssueCommand.cs#L28). [ValidationBehavior](../../../src/NetLinear.Application/Common/ValidationBehavior.cs#L24-L27) throws `ValidationException` before the handler runs, so no issue row and no team-counter increment happen. [Program.cs](../../../src/NetLinear.Api/Program.cs#L75-L92) returns 400 with `title: "ValidationException"` and the message in `detail`. Your criteria should assert all three: status, no row, title.
+
 ## Flow: Drag Issue Between States
 
 **Why it matters:** This is the signature workflow-state path and the clearest optimistic UI example.
@@ -83,6 +87,8 @@
 
 **Drill:** Sketch the failure path when two browsers move the same issue concurrently.
 
+**Check:** Compare your sketch with Kata 1 in [review katas](../04-code-reading-gym/04-review-katas.md). The loser gets 409 if its stale version is caught at line 28, and 500 if both pass the check and `xmin` rejects the second save. Either way the browser rolls back via `onError` and refetches via `onSettled`.
+
 ## Flow: Development Login
 
 **Why it matters:** It teaches authn vs authz. A token proves identity; it does not prove permission to a team.
@@ -101,3 +107,5 @@
 **Tests:** No auth tests found.
 
 **Drill:** Write a failing test description for "user with valid JWT cannot list another team's issues."
+
+**Check:** Your test must seed a second team the demo user does not belong to. Then notice it cannot be written yet: `src/` has no team-membership model (`grep -ri member src` finds nothing), so "belongs to" is undefined. The honest first step is the membership model, then the test.

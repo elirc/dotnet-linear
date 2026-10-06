@@ -1,5 +1,7 @@
 # Verification Log
 
+> **Status note (2026-10-06):** this log records the original 2026-06-09 documentation pass and is kept as-is below. Since then the code was committed as `f366038` on `main`, so the "no commits" and "untracked under a parent Git root" findings no longer apply. A 2026-10-06 static re-check (no build, no Docker) confirmed: all `#Lx-Ly` anchors under `docs/upskill` are within file bounds; the test project contains 3 `[Fact]` tests (2 in `IssueDomainTests.cs`, 1 in `ApiSmokeTests.cs`); `IsDevelopment()` appears only at `Program.cs:112` (Swagger), so `dev-login` is not environment-gated. Backend build/test status is still unverified locally.
+
 ## Snapshot
 
 - Requested pin command: `git rev-parse HEAD`
@@ -26,7 +28,7 @@ Evidence:
 - Only root metadata found among README/CONTRIBUTING/SECURITY/CHANGELOG/LICENSE was `README.md`.
 - No answer-key file found by the exclusion scan.
 - The repository has a uniform layered scaffold and no organic issue/PR/history artifacts.
-- `git status --short` shows this working tree lives under parent Git root `C:\Users\Owner` and NetLinear files are untracked.
+- `git status --short` showed this working tree living under a parent Git root, with NetLinear files untracked.
 
 `git log --oneline -30` output:
 
@@ -194,7 +196,7 @@ SAMPLE label=AddInfrastructure target=../../../src/NetLinear.Infrastructure/Depe
 
 ## Unfilled Stubs
 
-The full tree was created first as required. These files intentionally remain stubs due to single-pass budget; filled files favor verified anchors over breadth:
+These files are still one-line `TODO` stubs. Skip them; nothing in the filled files depends on them. (`04-code-reading-gym/04-review-katas.md` was filled on 2026-10-06 and is no longer a stub.)
 
 - `docs/upskill/01-codebase-cartography/README.md`
 - `docs/upskill/02-stack-and-language-mastery/README.md`
@@ -210,7 +212,6 @@ The full tree was created first as required. These files intentionally remain st
 - `docs/upskill/04-code-reading-gym/README.md`
 - `docs/upskill/04-code-reading-gym/02-trace-tables.md`
 - `docs/upskill/04-code-reading-gym/03-fake-code-contrasts.md`
-- `docs/upskill/04-code-reading-gym/04-review-katas.md`
 - `docs/upskill/05-quality-engineering/README.md`
 - `docs/upskill/05-quality-engineering/01-testing-strategy.md`
 - `docs/upskill/05-quality-engineering/02-writing-tests-here.md`
